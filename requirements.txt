@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+google-generativeai
+python-dotenv
+tqdm
+snowflake-connector-python
